@@ -29,7 +29,7 @@ unnecessary complexity.
 
 Simple architecture. Explicit logic. Good monitoring. Small, reversible changes.
 
-Usually from a terminal. Usually in Vim.
+Usually from a terminal. Usually in Vim(bindings in code).
 
 ## Elsewhere
 
